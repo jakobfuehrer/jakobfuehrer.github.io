@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Jakob Führer"
   pronouns         : "he/him"  
-  bio              : "Post-doctoral researcher at Johannes Kepler University Linz. My main interests are Discrete Geometry and Additive Combinatorics."
-  location         : "Linz"
-  employer         : "Johannes Kepler University"
+  bio              : "Post-doctoral researcher at Alfréd Rényi Institute of Mathematics. My main interests are Discrete Geometry and Additive Combinatorics."
+  location         : "Budapest"
+  employer         : "Alfréd Rényi Institute of Mathematics"
   uri              : # URL
-  email            : "jakob.fuehrer@jku.at" 
+  email            : "fuehrer@renyi.hu" 
 
   # Academic websites
   academia         : # URL
